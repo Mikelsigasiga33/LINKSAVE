@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-01T21:08:29",
+  "folders": [
+    {
+      "id": "1f51cfea-fcd7-4ecb-afa3-8ff5c46ce298",
+      "name": "Projetos",
+      "parent_id": null,
+      "created_at": "2026-12-01T21:07:52"
+    },
+    {
+      "id": "d92b5de6-fff9-4f8a-91a6-1340c9333693",
+      "name": "Ferramentas",
+      "parent_id": "1f51cfea-fcd7-4ecb-afa3-8ff5c46ce298",
+      "created_at": "2026-12-01T21:07:52"
+    },
+    {
+      "id": "a1fe5258-fe81-4555-ae53-0ed9066711f9",
+      "name": "Estudos",
+      "parent_id": null,
+      "created_at": "2026-12-01T21:07:52"
+    },
+    {
+      "id": "43f47fbc-5a5f-49cb-821a-ca2df8c99b1c",
+      "name": "Trabalho",
+      "parent_id": null,
+      "created_at": "2026-12-01T21:07:52"
+    },
+    {
+      "id": "542f7d74-4c2c-48e9-aaa3-a7ebbf84bf05",
+      "name": "ola",
+      "parent_id": null,
+      "created_at": "2026-12-01T21:08:29"
+    }
+  ],
+  "links": [
+    {
+      "id": "7f15a0e9-44df-4ae9-8e92-8bb53bb5ed31",
+      "title": "Apple",
+      "url": "https://www.apple.com",
+      "folder_id": null,
+      "created_at": "2026-12-01T21:07:52"
+    },
+    {
+      "id": "180227d2-d28e-4fd5-b4cd-f0b5bf17bdb7",
+      "title": "Google",
+      "url": "https://www.google.com",
+      "folder_id": null,
+      "created_at": "2026-12-01T21:07:52"
+    },
+    {
+      "id": "bc084c5d-0fb4-49a4-b347-7fccbdfb0cc8",
+      "title": "YouTube",
+      "url": "https://www.youtube.com",
+      "folder_id": null,
+      "created_at": "2026-12-01T21:07:52"
+    },
+    {
+      "id": "a5297647-1e2e-4e87-9e9c-163f5e7e8cb0",
+      "title": "Figma",
+      "url": "https://www.figma.com",
+      "folder_id": "1f51cfea-fcd7-4ecb-afa3-8ff5c46ce298",
+      "created_at": "2026-12-01T21:07:52"
+    },
+    {
+      "id": "0ced76e3-832f-499e-9055-67cd100e3306",
+      "title": "Notion",
+      "url": "https://www.notion.so",
+      "folder_id": "1f51cfea-fcd7-4ecb-afa3-8ff5c46ce298",
+      "created_at": "2026-12-01T21:07:52"
+    },
+    {
+      "id": "3615df8b-7c17-4c67-8c29-a88722c1824a",
+      "title": "GitHub",
+      "url": "https://github.com",
+      "folder_id": "d92b5de6-fff9-4f8a-91a6-1340c9333693",
+      "created_at": "2026-12-01T21:07:52"
+    },
+    {
+      "id": "7afb1af7-e5df-489e-95fb-379515a6f598",
+      "title": "VS Code Docs",
+      "url": "https://code.visualstudio.com/docs",
+      "folder_id": "d92b5de6-fff9-4f8a-91a6-1340c9333693",
+      "created_at": "2026-12-01T21:07:52"
+    },
+    {
+      "id": "d4dc882e-2248-4739-99da-0644d00c9b17",
+      "title": "Python Docs",
+      "url": "https://docs.python.org/pt-br/3/",
+      "folder_id": "a1fe5258-fe81-4555-ae53-0ed9066711f9",
+      "created_at": "2026-12-01T21:07:52"
+    },
+    {
+      "id": "03e6dd95-3a9e-4d3a-91c3-f5335eb3ae29",
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org",
+      "folder_id": "a1fe5258-fe81-4555-ae53-0ed9066711f9",
+      "created_at": "2026-12-01T21:07:52"
+    },
+    {
+      "id": "bdd96b53-27e8-4dcc-bdf4-80452ea66d8d",
+      "title": "Google Drive",
+      "url": "https://drive.google.com",
+      "folder_id": "43f47fbc-5a5f-49cb-821a-ca2df8c99b1c",
+      "created_at": "2026-12-01T21:07:52"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Finder — Links</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="finder">
+      <!-- Barra Superior Minimalista estilo macOS Finder -->
+      <header id="menu-bar">
+        <div class="toolbar-left">
+          <button
+            id="btn-back"
+            class="back-button hidden"
+            type="button"
+            title="Voltar atrás (Alt+←)"
+            aria-label="Voltar atrás"
+          >
+            <svg
+              width="15"
+              height="15"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M10 3.5L5.5 8L10 12.5"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <nav id="breadcrumbs" class="breadcrumbs" aria-label="Caminho atual"></nav>
+        </div>
+        <div class="toolbar-right">
+          <button id="btn-new-folder" class="new-folder-btn" type="button">
+            <svg
+              width="13"
+              height="13"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M8 3.25V12.75M3.25 8H12.75"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>Nova Pasta</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Área Central Limpa (Grelha de Pastas e Links, sem Sidebar) -->
+      <main id="files" tabindex="0" aria-label="Pastas e links"></main>
+
+      <!-- Barra de Estado estilo Finder -->
+      <footer id="status-bar">
+        <span id="status-count" class="finder-details">0 itens</span>
+        <span id="status-toast" class="status-toast" aria-live="polite"></span>
+      </footer>
+    </div>
+
+    <!-- Menu Flutuante de Contexto estilo macOS -->
+    <div id="context-menu" class="context-menu hidden" role="menu"></div>
+
+    <!-- Modal estilo Apple (Nova Pasta / Criar Link / Renomear / Editar / Apagar) -->
+    <div id="modal-backdrop" class="modal-backdrop hidden" aria-hidden="true">
+      <div id="modal" class="modal" role="dialog" aria-modal="true">
+        <div id="modal-toolbar" class="modal-toolbar">Título</div>
+        <form id="modal-form" class="dialog-body">
+          <div id="modal-fields"></div>
+          <p id="modal-error" class="modal-error hidden"></p>
+          <div id="modal-buttons" class="dialog-buttons"></div>
+        </form>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

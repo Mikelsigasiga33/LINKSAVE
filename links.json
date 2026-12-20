@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-01T20:55:45",
+  "folders": [
+    {
+      "id": "7bf9b57a-aade-40b5-8096-a41a2c6647b1",
+      "name": "Projetos",
+      "parent_id": null,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "1ca6fba4-013d-46e4-b57c-c1ca618ad786",
+      "name": "Ferramentas",
+      "parent_id": "7bf9b57a-aade-40b5-8096-a41a2c6647b1",
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "a8053f1f-6ff1-471e-813a-2230363817f9",
+      "name": "Design & UI",
+      "parent_id": "7bf9b57a-aade-40b5-8096-a41a2c6647b1",
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "7e071b5e-8be8-4384-9bb7-2b792b21480c",
+      "name": "Estudos",
+      "parent_id": null,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "84dcf251-7739-4e76-aace-2c10e4b3c811",
+      "name": "Python",
+      "parent_id": "7e071b5e-8be8-4384-9bb7-2b792b21480c",
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "4c6cf1cb-5462-4c03-a58b-1ae8e85a011d",
+      "name": "Trabalho",
+      "parent_id": null,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "88a4ddb9-d4b8-492f-a559-736d986cbb50",
+      "name": "Leitura & Notícias",
+      "parent_id": null,
+      "created_at": "2026-12-01T20:55:45"
+    }
+  ],
+  "links": [
+    {
+      "id": "1c048054-fc48-4f3a-bc6d-bffb64db070c",
+      "title": "Google",
+      "url": "https://www.google.com",
+      "folder_id": null,
+      "favorite": false,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "ad3c099d-10a4-4317-adb2-88a58d9d28d4",
+      "title": "Wikipedia",
+      "url": "https://pt.wikipedia.org",
+      "folder_id": null,
+      "favorite": false,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "17b987dc-2f46-4d07-bd54-a788263f2eaa",
+      "title": "GitHub",
+      "url": "https://github.com",
+      "folder_id": "1ca6fba4-013d-46e4-b57c-c1ca618ad786",
+      "favorite": true,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "75d74835-78ae-41fa-a156-876a0b7965c6",
+      "title": "Visual Studio Code — Documentação",
+      "url": "https://code.visualstudio.com/docs",
+      "folder_id": "1ca6fba4-013d-46e4-b57c-c1ca618ad786",
+      "favorite": false,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "8baf0dcd-2b5c-42a3-9d82-d2da91457b3d",
+      "title": "Regex101 — Testador de Expressões Regulares",
+      "url": "https://regex101.com",
+      "folder_id": "1ca6fba4-013d-46e4-b57c-c1ca618ad786",
+      "favorite": true,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "068e8bee-55bc-42ca-85a6-bdec639828ec",
+      "title": "Figma",
+      "url": "https://www.figma.com",
+      "folder_id": "a8053f1f-6ff1-471e-813a-2230363817f9",
+      "favorite": true,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "300348f2-88af-48a8-8d1d-4b1b3687acac",
+      "title": "Fluent 2 Design System (Windows 11)",
+      "url": "https://fluent2.microsoft.design",
+      "folder_id": "a8053f1f-6ff1-471e-813a-2230363817f9",
+      "favorite": false,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "7d7b524a-7730-4417-b8cb-57adfb2b078b",
+      "title": "Coolors — Paletas de Cores",
+      "url": "https://coolors.co",
+      "folder_id": "a8053f1f-6ff1-471e-813a-2230363817f9",
+      "favorite": false,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "570b70e4-8274-49bf-8446-4ccaba7f32cb",
+      "title": "Documentação Oficial do Python",
+      "url": "https://docs.python.org/pt-br/3/",
+      "folder_id": "84dcf251-7739-4e76-aace-2c10e4b3c811",
+      "favorite": true,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "d2015736-5f31-4bff-8cb7-86252592f457",
+      "title": "CustomTkinter — Repositório e Wiki",
+      "url": "https://github.com/TomSchimansky/CustomTkinter",
+      "folder_id": "84dcf251-7739-4e76-aace-2c10e4b3c811",
+      "favorite": true,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "359804b2-ade0-4dcc-bb3b-f26d25be5716",
+      "title": "Real Python — Tutoriais",
+      "url": "https://realpython.com",
+      "folder_id": "84dcf251-7739-4e76-aace-2c10e4b3c811",
+      "favorite": false,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "da03741c-4f73-4dc7-9271-e2093743dcab",
+      "title": "Notion — Espaço de Trabalho",
+      "url": "https://www.notion.so",
+      "folder_id": "4c6cf1cb-5462-4c03-a58b-1ae8e85a011d",
+      "favorite": false,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "c31b6f1c-d1e3-4fd5-a5b7-452f27eaa3a9",
+      "title": "Google Drive",
+      "url": "https://drive.google.com",
+      "folder_id": "4c6cf1cb-5462-4c03-a58b-1ae8e85a011d",
+      "favorite": false,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "d1752d50-17da-44eb-91f6-32c791de00e6",
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org",
+      "folder_id": "88a4ddb9-d4b8-492f-a559-736d986cbb50",
+      "favorite": false,
+      "created_at": "2026-12-01T20:55:45"
+    },
+    {
+      "id": "1dee810e-1123-4779-b88d-330c6d58e942",
+      "title": "Hacker News",
+      "url": "https://news.ycombinator.com",
+      "folder_id": "88a4ddb9-d4b8-492f-a559-736d986cbb50",
+      "favorite": false,
+      "created_at": "2026-12-01T20:55:45"
+    }
+  ]
+}

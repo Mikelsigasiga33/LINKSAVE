@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-01T21:39:20",
+  "folders": [
+    {
+      "id": "e3e0c7f3-84c3-453a-863c-850b68a2acd2",
+      "name": "Projetos",
+      "parent_id": null,
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "4ddebc5a-39bb-4d74-a0b2-19921f1d0cc9",
+      "name": "Ferramentas",
+      "parent_id": "e3e0c7f3-84c3-453a-863c-850b68a2acd2",
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "eff954e1-d897-45b0-8359-4657f0e9b5bf",
+      "name": "Estudos",
+      "parent_id": null,
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "f1940c5f-3bcc-40d4-8178-57389c3f0f5b",
+      "name": "Trabalho",
+      "parent_id": null,
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "143cfb10-66c3-4390-b956-f32192506b5b",
+      "name": "das",
+      "parent_id": null,
+      "created_at": "2026-12-01T21:33:08"
+    },
+    {
+      "id": "19fba74a-cfb1-454f-99f8-974e4932f33c",
+      "name": "asdas",
+      "parent_id": null,
+      "created_at": "2026-12-01T21:33:11"
+    }
+  ],
+  "links": [
+    {
+      "id": "7734a724-16ef-4141-9f9b-fed8c8afe81c",
+      "title": "Apple",
+      "url": "https://www.apple.com",
+      "folder_id": null,
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "d22e0350-837f-4915-9e92-4231b9257981",
+      "title": "Google",
+      "url": "https://www.google.com",
+      "folder_id": null,
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "f3bda2b5-d336-42b4-aba2-369dc0811c2d",
+      "title": "YouTube",
+      "url": "https://www.youtube.com",
+      "folder_id": null,
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "622ad5a2-d8e8-41ac-9e40-d99038d01024",
+      "title": "Figma",
+      "url": "https://www.figma.com",
+      "folder_id": "e3e0c7f3-84c3-453a-863c-850b68a2acd2",
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "72441f04-9249-41f1-9d7d-16d9d6a233fc",
+      "title": "Notion",
+      "url": "https://www.notion.so",
+      "folder_id": "e3e0c7f3-84c3-453a-863c-850b68a2acd2",
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "27d821dd-ba6a-43b8-8e6b-d061367aa9a6",
+      "title": "GitHub",
+      "url": "https://github.com",
+      "folder_id": "4ddebc5a-39bb-4d74-a0b2-19921f1d0cc9",
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "af184e17-db32-492e-a4f1-87c1047c20fd",
+      "title": "VS Code Docs",
+      "url": "https://code.visualstudio.com/docs",
+      "folder_id": "4ddebc5a-39bb-4d74-a0b2-19921f1d0cc9",
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "6a396f50-9905-47b9-8d1e-18f0af0eaae4",
+      "title": "Python Docs",
+      "url": "https://docs.python.org/pt-br/3/",
+      "folder_id": "eff954e1-d897-45b0-8359-4657f0e9b5bf",
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "08f46c83-8849-43a1-93fd-9cb84232e09c",
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org",
+      "folder_id": "eff954e1-d897-45b0-8359-4657f0e9b5bf",
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "425575c0-1f3c-41a2-8fd0-efec16daba52",
+      "title": "Google Drive",
+      "url": "https://drive.google.com",
+      "folder_id": "f1940c5f-3bcc-40d4-8178-57389c3f0f5b",
+      "created_at": "2026-12-01T21:31:11"
+    },
+    {
+      "id": "cb47bc1f-811b-4621-a9d9-17423577f238",
+      "title": "PET CF 50g (Amostra) Carbon Fiber",
+      "url": "https://evolt.pt/produto/petg-cf-50g-amostra-carbon-fiber-azurefilm/",
+      "folder_id": "143cfb10-66c3-4390-b956-f32192506b5b",
+      "created_at": "2026-12-01T21:39:20"
+    }
+  ]
+}
